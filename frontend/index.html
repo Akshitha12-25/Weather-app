@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="day">
+
+<div class="card">
+  <h1>Weather App</h1>
+
+  <div class="search-row">
+    <input type="text" id="cityInput" placeholder="Enter city">
+    <button onclick="getWeather()">Search</button>
+  </div>
+
+  <div class="controls">
+    <button onclick="toggleUnit()">°C / °F</button>
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+
+  <div id="loader" class="loader hidden"></div>
+  <div id="error" class="error"></div>
+
+  <div id="weatherBox" class="hidden">
+    <i id="weatherIcon" class="weather-icon fa-solid fa-cloud"></i>
+
+    <h2 id="temp">--</h2>
+    <p id="condition">---</p>
+    <p id="feels">Feels like --</p>
+
+    <div class="stats">
+      <div><i class="fa-solid fa-droplet"></i> <span id="humidity">--</span>%</div>
+      <div><i class="fa-solid fa-wind"></i> <span id="wind">--</span> m/s</div>
+    </div>
+
+    <div class="city-pill" id="cityName"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
