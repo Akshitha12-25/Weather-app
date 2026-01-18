@@ -5,7 +5,9 @@ const cors = require("cors");
 const app = express();
 app.use(cors());
 
-const API_KEY = "a90748784333b189e1733d20e21038fc"; // put your key here
+require("dotenv").config();
+const API_KEY = process.env.API_KEY;
+
 
 app.get("/weather", async (req, res) => {
   const city = req.query.city;
